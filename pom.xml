@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.siddhesh.cognifyz</groupId>
+    <artifactId>cognifyz-software-development-internship</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+
+    <name>Cognifyz Software Development Internship Portfolio</name>
+    <description>
+        Six Java console applications built for the Cognifyz Technologies
+        Software Development Internship, structured as a Maven multi-module
+        reactor with shared common and TaskFlow-core libraries.
+    </description>
+
+    <modules>
+        <module>common</module>
+        <module>taskflow-core</module>
+        <module>level-1-beginner/task-01-codequest</module>
+        <module>level-1-beginner/task-02-patternforge</module>
+        <module>level-2-intermediate/task-03-taskflow-crud</module>
+        <module>level-2-intermediate/task-04-tempx</module>
+        <module>level-3-advanced/task-05-taskflow-persistence</module>
+        <module>level-3-advanced/task-06-scrapesphere</module>
+    </modules>
+
+    <properties>
+        <maven.compiler.release>21</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <junit.version>5.10.2</junit.version>
+        <jsoup.version>1.17.2</jsoup.version>
+        <shade.version>3.5.2</shade.version>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>com.siddhesh.cognifyz</groupId>
+                <artifactId>cognifyz-common</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.siddhesh.cognifyz</groupId>
+                <artifactId>cognifyz-taskflow-core</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.junit.jupiter</groupId>
+                <artifactId>junit-jupiter</artifactId>
+                <version>${junit.version}</version>
+                <scope>test</scope>
+            </dependency>
+            <dependency>
+                <groupId>org.jsoup</groupId>
+                <artifactId>jsoup</artifactId>
+                <version>${jsoup.version}</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-surefire-plugin</artifactId>
+                    <version>3.2.5</version>
+                </plugin>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-shade-plugin</artifactId>
+                    <version>${shade.version}</version>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
+</project>

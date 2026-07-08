@@ -1,0 +1,5 @@
+# Created at 2026-07-09T01:26:59.219
+Boot Manifest-JAR contains absolute paths in classpath 'D:\cognify internship\level-1-beginner\task-01-codequest\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

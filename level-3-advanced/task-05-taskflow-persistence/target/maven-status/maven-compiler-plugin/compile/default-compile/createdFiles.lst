@@ -1,0 +1,4 @@
+com\siddhesh\cognifyz\taskflow\persistence\repository\FileTaskRepository.class
+com\siddhesh\cognifyz\taskflow\persistence\Main.class
+com\siddhesh\cognifyz\taskflow\persistence\repository\TaskFileMapper.class
+com\siddhesh\cognifyz\taskflow\persistence\exception\TaskPersistenceException.class

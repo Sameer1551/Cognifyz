@@ -1,0 +1,10 @@
+com\siddhesh\cognifyz\scrapesphere\Main.class
+com\siddhesh\cognifyz\scrapesphere\scraper\GenericScraper.class
+com\siddhesh\cognifyz\scrapesphere\ui\ConsoleUI.class
+com\siddhesh\cognifyz\scrapesphere\scraper\QuotesScraper.class
+com\siddhesh\cognifyz\scrapesphere\util\RobotsChecker.class
+com\siddhesh\cognifyz\scrapesphere\scraper\BooksScraper.class
+com\siddhesh\cognifyz\scrapesphere\model\Article.class
+com\siddhesh\cognifyz\scrapesphere\scraper\WebScraper.class
+com\siddhesh\cognifyz\scrapesphere\exception\ScrapingException.class
+com\siddhesh\cognifyz\scrapesphere\service\ScraperService.class
